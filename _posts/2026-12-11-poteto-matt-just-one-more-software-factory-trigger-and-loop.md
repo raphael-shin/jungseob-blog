@@ -1,12 +1,13 @@
 ---
 layout: post
-title: "소프트웨어 팩토리 하나만 더, Lauren Tan과 Matt가 말하는 트리거와 루프"
+title: "소프트웨어 팩토리 하나만 더, Lauren Tan과 Matt Palmer가 말하는 트리거와 루프"
 date: "2026-12-11 10:02:28 +0900"
 created: "2026-12-11T10:02:28+09:00"
+last_modified_at: "2026-12-13 10:52:49 +0900"
 source: "https://x.com/i/broadcasts/2JQpXzoKkleqbm"
 source_title: "JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt"
 author: jungseob
-source_author: "Lauren Tan (@poteto), Matt"
+source_author: "Lauren Tan (@poteto), Matt Palmer (@mattyp)"
 source_published: "2026-12-09"
 type: blog-knowledge-note
 published: true
@@ -34,7 +35,7 @@ tags:
 
 ## 엔지니어의 지렛대는 아래층으로 옮겨 간다
 
-이 글은 Lauren Tan과 Matt가 12월 9일 저녁 X에서 한 100분짜리 생방송을 옮긴 것이다. 주제는 요즘 논쟁이 뜨거운 소프트웨어 팩토리다. 아래는 Lauren의 말을 그의 목소리로 옮기고 Matt의 말은 이름을 밝혀 적은 것이다.
+이 글은 Lauren Tan과 Matt Palmer가 12월 9일 저녁 X에서 한 100분짜리 생방송을 옮긴 것이다. 주제는 요즘 논쟁이 뜨거운 소프트웨어 팩토리다. 아래는 Lauren의 말을 그의 목소리로 옮기고 Matt의 말은 이름을 밝혀 적은 것이다.
 
 나는 이 논쟁에 얼마간 불을 붙였다. 소프트웨어 팩토리를 족제비 말이라고 불렀기 때문이다. 돌아보면 조금 심한 표현이었다. 내 뜻은 이 말이 아주 모호하다는 것이었다. 너무 넓어서 무엇이든 뜻하도록 비틀 수 있다. 그러면 신비한 분위기가 생긴다. 팩토리를 어떻게 짓지, 누구에게 사야 하나 하고 궁금해하게 된다. 내가 발표와 글에서 하는 말은 직접 지을 수 있다는 것이다.
 
