@@ -20,7 +20,11 @@ layout: compress
   <body class="editorial-site layout-{{ page.layout }}">
     <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
     <header class="site-masthead">
-      <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      {% if page.layout == 'home' %}
+        <h1 class="wordmark"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      {% else %}
+        <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      {% endif %}
       <nav aria-label="주 메뉴">
         <a href="{{ '/' | relative_url }}">최신 글</a>
         <a href="{{ '/categories/' | relative_url }}">카테고리</a>
@@ -29,16 +33,6 @@ layout: compress
       </nav>
       {% if page.layout == 'home' %}{% include topbar.html lang=lang %}{% endif %}
     </header>
-    {% if page.layout == 'home' %}
-    <section class="journal-hero" aria-labelledby="journal-title">
-      <div class="hero-horizon" aria-hidden="true"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">기술과 생각의 기록</p>
-        <h1 id="journal-title">읽고, 이해하고,<br>행동합니다.</h1>
-        <a class="hero-link" href="#main-content"><span>최근 지식 노트</span><span aria-hidden="true">↓</span></a>
-      </div>
-    </section>
-    {% endif %}
 
     <div id="main-wrapper" class="d-flex justify-content-center">
       <div class="container d-flex flex-column px-xxl-5">

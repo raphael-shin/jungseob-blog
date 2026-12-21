@@ -1,0 +1,58 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+
+{% assign pinned = site.posts | where: 'pin', true %}
+{% assign regular = site.posts | where_exp: 'item', 'item.pin != true and item.hidden != true' %}
+{% assign offset = paginator.page | minus: 1 | times: paginator.per_page %}
+{% assign posts = pinned | concat: regular | slice: offset, paginator.per_page %}
+
+<div id="post-list">
+  {% for post in posts %}
+    {% if post.tags contains '에이전트' or post.tags contains 'ai-agents' or post.tags contains '코딩에이전트' %}
+      {% assign illustration = 'agents' %}
+    {% elsif post.tags contains '보안' or post.tags contains 'security' %}
+      {% assign illustration = 'security' %}
+    {% elsif post.tags contains 'software-engineering' or post.tags contains '소프트웨어엔지니어링' %}
+      {% assign illustration = 'code' %}
+    {% else %}
+      {% assign illustration = 'notes' %}
+    {% endif %}
+    {% assign fallback = '/assets/img/thumbnails/' | append: illustration | append: '.svg' %}
+    {% assign image = post.image.path | default: post.image %}
+
+    <article>
+      <a class="note-link" href="{{ post.url | relative_url }}">
+        <div>
+          <h2>{{ post.title | escape }}</h2>
+          <p>{% include post-summary.html %}</p>
+          <div class="note-meta">
+            {% if post.pin %}<i class="fas fa-thumbtack" aria-label="{{ site.data.locales[lang].post.pin_prompt }}"></i>{% endif %}
+            {% include datetime.html date=post.date lang=lang %}
+            {% if post.categories.size > 0 %}
+              <span>{{ post.categories | join: ', ' | escape }}</span>
+            {% endif %}
+          </div>
+        </div>
+        <div class="note-thumbnail">
+          {% if image %}
+            {% unless image contains '://' %}
+              {% if post.media_subpath %}
+                {% assign image = post.media_subpath | append: '/' | append: image | replace: '//', '/' %}
+              {% endif %}
+            {% endunless %}
+            <img src="{{ image | escape }}" alt="" onerror="this.onerror=null;this.src='{{ fallback | relative_url }}'">
+          {% else %}
+            <img src="{{ fallback }}" alt="">
+          {% endif %}
+        </div>
+      </a>
+    </article>
+  {% endfor %}
+</div>
+
+{% if paginator.total_pages > 1 %}
+  {% include post-paginator.html %}
+{% endif %}

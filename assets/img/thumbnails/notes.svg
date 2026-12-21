@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216">
+  <defs>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path stroke="#4d582f" stroke-width="2" d="M0 0v6"/>
+    </pattern>
+  </defs>
+  <path fill="#efdcb0" d="M0 0h360v216H0z"/>
+  <circle cx="227" cy="82" r="55" fill="#df653c"/>
+  <path fill="url(#lines)" d="m0 117 84-50 182 149H0z"/>
+  <path fill="#89935e" d="m0 188 147-91 213 119H0z"/>
+  <path fill="#2c4b40" d="m65 216 232-120 63 18v102z"/>
+</svg>
