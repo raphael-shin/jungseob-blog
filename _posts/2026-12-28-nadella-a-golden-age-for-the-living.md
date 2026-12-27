@@ -3,6 +3,7 @@ layout: post
 title: "살아 있는 사람들을 위한 황금기"
 date: "2026-12-28 08:16:40 +0900"
 created: "2026-12-28T08:16:40+09:00"
+last_modified_at: "2026-12-28 08:39:18 +0900"
 source: "https://x.com/satyanadella/status/2137211713187713495"
 source_title: "A Golden Age for the Living"
 author: jungseob
@@ -13,6 +14,14 @@ published: true
 render_with_liquid: false
 categories: [지식 노트]
 description: "Satya Nadella는 Ada Palmer의 르네상스 책을 읽고 AI 시대가 어떻게 기억될지보다 지금 어떻게 살아지고 있는지를 묻는다. 걸작을 남긴 시대가 살기 좋은 시대였던 것은 아니다. 그는 르네상스의 일화에서 오늘의 선택에 쓸 교훈 다섯 가지를 끌어낸다."
+image:
+  path: "https://raphael-shin.github.io/jungseob-blog/assets/img/nadella-a-golden-age-for-the-living/cover.jpg"
+  alt: "Satya Nadella의 인물 사진"
+  credit: "Brian Smale and Microsoft"
+  credit_url: "https://commons.wikimedia.org/wiki/File:Satya_smiling-print.jpg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  credit_note: "크기 조정"
 tags:
   - knowledge
   - blog

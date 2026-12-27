@@ -50,6 +50,15 @@ script_includes:
       </p>
     {% endif %}
 
+    {% comment %} Photo credit for openly licensed covers (image.credit, credit_url, license, license_url). {% endcomment %}
+    {% if page.image.credit %}
+      <p class="post-image-credit">
+        사진: <a href="{{ page.image.credit_url }}" target="_blank" rel="noopener noreferrer">{{ page.image.credit }}</a>
+        {%- if page.image.license -%}, {% if page.image.license_url %}<a href="{{ page.image.license_url }}" target="_blank" rel="license noopener noreferrer">{{ page.image.license }}</a>{% else %}{{ page.image.license }}{% endif %}{%- endif -%}
+        {%- if page.image.credit_note -%}, {{ page.image.credit_note }}{%- endif -%}
+      </p>
+    {% endif %}
+
     <div class="post-meta text-muted">
       <!-- published date -->
       <span>
